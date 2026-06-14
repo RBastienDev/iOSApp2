@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		23B6E8062FDF165D00E015EA /* Stickers in Resources */ = {isa = PBXBuildFile; fileRef = 23B6E8052FDF165D00E015EA /* Stickers */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		23B6E7D62FDEE93C00E015EA /* Cards.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cards.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		23B6E8052FDF165D00E015EA /* Stickers */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Stickers; path = "../../../../../Users/robertbastien/Desktop/suia-materials-editions-3.0/16-adding-assets-to-your-app/assets/Stickers"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		23B6E7CD2FDEE93C00E015EA = {
 			isa = PBXGroup;
 			children = (
+				23B6E8052FDF165D00E015EA /* Stickers */,
 				23B6E7D82FDEE93C00E015EA /* Cards */,
 				23B6E7D72FDEE93C00E015EA /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				23B6E8062FDF165D00E015EA /* Stickers in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
